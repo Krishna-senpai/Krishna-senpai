@@ -1,24 +1,68 @@
-# 💫 About Me:
-🔭 I'm currently working on Python automation scripts and AI calling agents.<br><br>👯 I'm looking to collaborate on interesting AI/ML projects.<br><br>🤝 I'm looking for help with scaling machine learning models.<br><br>🌱 I'm currently learning new AI frameworks and voice integration systems.<br><br>💬 Ask me about Python web scraping, data cleaning, or tech stuff!<br><br>⚡ Fun fact I run on clean code and a strict high-protein diet. When I'm away from the keyboard, you'll find me hitting new PRs at the gym! 🏋️‍♂️
+<!-- Dynamic dark-mode GitHub profile README for Krishna-senpai -->
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090d16,50:1e1b4b,100:0e7490&text=Krishna%20Tyagi&fontAlign=50&fontAlignY=38&fontColor=f8fafc&fontSize=46&desc=M.Tech%20AI%20%7C%20Python%20Backend%20%7C%20AI%20Voice%20Agents%20%26%20Automation&descAlign=50&descAlignY=58&descSize=16&animation=fadeIn" alt="Krishna Tyagi profile header" />
+</p>
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/Krishna-senpai.bsky.social) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/2g8MWBZh) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Krishnasenpai) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/krishnatyagi__24) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-tyagi-195877255) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@KrishnaTya28542) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@krishnatyagi8005) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishnatyagi86@gmail.com) 
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=M.Tech+in+Artificial+Intelligence+@+NIET;Python+Backend+%26+Automation+Developer;Building+AI+Voice+Agents+%26+NLP+Tools;Running+Local+LLMs+%26+Workflow+Pipelines" alt="Animated typing intro" />
+  </a>
+</p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Krishna-senpai&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Krishna-senpai&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krishna-senpai&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Krishna-senpai&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://github.com/Krishna-senpai?tab=repositories"><strong>Projects</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://github.com/Krishna-senpai"><strong>GitHub</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="mailto:krishnatyagi@example.com"><strong>Contact</strong></a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Krishna-senpai&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About
+
+I'm **Krishna Tyagi**, an M.Tech Artificial Intelligence student focused on **Python backend systems, workflow automation, NLP applications, and AI voice agents**. I enjoy turning repetitive, manual tasks into clean, automated scripts and building practical AI tools that run reliably.
+
+Outside of code, I train in boxing and strength training—always chasing new PRs in both code quality and the gym.
+
+### Core Focus
+
+`AI Voice Agents` / `Python Backend` / `Workflow Automation` / `NLP & Local LLMs` / `IoT Systems`
+
+Applied in automated calling systems, resume-to-JD matching engines, Google Sheets bulk automation, web scraping pipelines, and wearable IoT health monitoring research.
+
+### Tech Stack
+
+**Languages & Data:** `Python` / `SQL` / `NumPy` / `Pandas` / `Scikit-learn`  
+**AI & Automation:** `LangChain` / `CrewAI` / `Ollama (Llama 3, Phi-3)` / `n8n` / `Google Apps Script` / `Twilio` / `VideoSDK`  
+**Backend & Tools:** `Flask` / `REST APIs` / `BeautifulSoup` / `Git & GitHub` / `Linux Mint` / `VS Code`
+
+### Featured Projects
+
+**[AI Resume & JD Matcher](https://github.com/Krishna-senpai)**<br>
+Web application that parses resumes and job descriptions to calculate alignment scores using TF-IDF and Cosine Similarity.<br>
+`Python` `Flask` `PyPDF2` `Scikit-learn` `NLP`
+
+**[WBAN & IoT Cardiac Monitoring System](https://github.com/Krishna-senpai)**<br>
+M.Tech AI research proposal and Innovation Disclosure prototype exploring wearable cardiac monitoring with automated emergency drug-delivery concepts.<br>
+`IoT` `WBAN` `AI` `Healthcare`
+
+**[AI Voice Agents & Workflow Automation](https://github.com/Krishna-senpai)**<br>
+Automated calling and task-execution pipelines combining voice SDKs, telephony APIs, and local LLM orchestration.<br>
+`Twilio` `VideoSDK` `n8n` `Ollama`
+
+**[Google Sheets Bulk Automation Suite](https://github.com/Krishna-senpai)**<br>
+Custom Apps Script utilities for automatic column aggregation and scheduled bulk email workflows.<br>
+`Google Apps Script` `Google Sheets` `Automation`
+
+### Contribution Skyline
+
+<p align="center">
+  <img width="100%" src="./assets/isometric-streak-live.svg" alt="Dynamic six-month isometric GitHub contribution skyline" />
+</p>
+
+### Engineering Loop
+
+```text
+Identify Bottleneck -> Script Prototype -> Integrate AI -> Test & Optimize -> Automate
