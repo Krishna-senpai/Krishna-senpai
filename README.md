@@ -1,12 +1,8 @@
-<!-- Minimal dynamic GitHub profile README for Krishna-senpai -->
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090d16,50:1e1b4b,100:0e7490&text=Krishna%20Tyagi&fontAlign=50&fontAlignY=38&fontColor=f8fafc&fontSize=48&desc=Python%20Backend%20%7C%20AI%20Voice%20Agents%20%7C%20Workflow%20Automation&descAlign=50&descAlignY=58&descSize=16" alt="Krishna Tyagi profile header" />
-</p>
+<!-- Clean GitHub Profile README for Krishna-senpai (No GitHub Actions required) -->
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=780&lines=Python+Backend+Developer;AI+Voice+Agents+%26+Calling+Systems;Workflow+%26+Sheets+Automation;Building+Practical+AI+%26+NLP+Tools" alt="Animated typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Krishna+Tyagi;Python+Backend+%26+Automation;AI+Voice+Agents+%26+NLP+Tools;Turning+Manual+Work+Into+Code" alt="Krishna Tyagi animated intro" />
   </a>
 </p>
 
@@ -18,11 +14,16 @@
   <a href="mailto:krishnatyagi@example.com">Contact</a>
 </p>
 
-### About
+---
 
-I build practical AI tools, Python backend systems, and workflow automation solutions—with a focus on AI voice agents, NLP applications, web scraping, IoT prototypes, and scripts that turn messy manual work into clean, automated pipelines.
+### About Me
 
-Right now I am sharpening local LLM orchestration and voice integration systems while building reliable tools that actually save time.
+* 🔭 I'm currently working on **Python automation scripts** and **AI calling agents**.
+* 👯 I'm looking to collaborate on interesting **AI/ML projects**.
+* 🤝 I'm looking for help with scaling machine learning models.
+* 🌱 I'm currently learning new AI frameworks and voice integration systems.
+* 💬 Ask me about **Python, web scraping, data cleaning, or tech stuff!**
+* ⚡ Fun fact: I run on clean code and a strict high-protein diet. When I'm away from the keyboard, you'll find me hitting new PRs at the gym! 🏋️
 
 ### Focus
 
@@ -52,10 +53,12 @@ Sensor-based prototype exploring wearable cardiac monitoring with automated emer
 Custom Apps Script utilities for automatic column aggregation and scheduled bulk email workflows.<br>
 `Google Apps Script` `Google Sheets` `Automation`
 
-### GitHub Streak
+### GitHub Stats
 
 <p align="center">
-  <img width="100%" src="./assets/isometric-streak-live.svg" alt="Dynamic six-month isometric GitHub contribution skyline" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Krishna-senpai&show_icons=true&theme=tokyonight&bg_color=090d16&border_color=1e293b&title_color=22d3ee&icon_color=818cf8&text_color=cbd5e1" alt="Krishna-senpai GitHub stats" />
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-senpai&layout=compact&theme=tokyonight&bg_color=090d16&border_color=1e293b&title_color=22d3ee&text_color=cbd5e1" alt="Top languages" />
 </p>
 
 ### Build Loop
