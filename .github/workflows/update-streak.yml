@@ -1,0 +1,34 @@
+name: Update Isometric Streak SVG
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate SVG and update README
+        env:
+          GITHUB_USERNAME: Krishna-senpai
+        run: node scripts/generate-streak.js
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/isometric-streak-live.svg README.md
+          git diff --staged --quiet || git commit -m "chore: update isometric streak timeline"
+          git push
